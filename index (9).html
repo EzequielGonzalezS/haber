@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | La fuga de Hladík</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Libre+Baskerville:ital@1&display=swap" rel="stylesheet">
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- menu -->
+<nav class="navbar navbar-expand-md barra sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">La fuga de Hladík</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="proceso.html">Proceso</a></li>
+        <li class="nav-item"><a class="nav-link" href="equipo.html">Equipo</a></li>
+        <li class="nav-item"><a class="btn btn-dorado btn-sm px-3" href="tpfinalparte2/index.html">Jugar</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- portada -->
+<header class="portada portada-imagen">
+  <div class="container">
+    <p class="text-uppercase mb-2 lugar">Praga, 1939</p>
+    <h1>La fuga de Hladík</h1>
+    <p class="epigrafe fs-5 mt-3 mb-4">Un laberinto, un soldado que patrulla y una sola salida.</p>
+    <div class="d-flex flex-wrap justify-content-center gap-3">
+      <a class="btn btn-dorado btn-lg px-4" href="tpfinalparte2/index.html">Jugar el laberinto</a>
+      <button class="btn btn-contorno btn-lg px-4" type="button" data-bs-toggle="modal" data-bs-target="#modalControles">Cómo se juega</button>
+    </div>
+  </div>
+</header>
+
+<!-- contenido -->
+<main class="container">
+
+  <!-- obra -->
+  <section class="row g-4 align-items-center mb-5">
+    <div class="col-lg-7">
+      <h2 class="mb-3">La obra</h2>
+      <p><em>El milagro secreto</em> es un cuento de Jorge Luis Borges. Jaromir Hladík es un escritor judío que vive en Praga cuando los nazis entran a la ciudad. Lo arrestan y lo condenan a morir fusilado.</p>
+      <p>Hladík solo le pide una cosa a Dios: un año más de vida para terminar su obra de teatro, <em>Los enemigos</em>. La respuesta llega en el último instante, antes de que disparen: el tiempo se detiene y le concede ese año dentro de su mente.</p>
+      <p class="mb-0">Nuestro proyecto toma ese relato y lo vuelve juego: ¿se puede escapar, o el único final posible es el que escribe Borges?</p>
+    </div>
+    <div class="col-lg-5">
+      <img class="marco" src="img/victoria.jpg" alt="Un hombre camina de espaldas por una calle empedrada de Praga, de noche y con niebla">
+      <p class="cita mt-3 mb-0">Praga, 1939: la ciudad donde empieza el relato.</p>
+    </div>
+  </section>
+
+  <!-- juegos -->
+  <section class="mb-5">
+    <h2 class="mb-4">Dos formas de recorrer la historia</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card tarjeta">
+          <img class="card-img-top" src="img/derrota.jpg" alt="Una celda oscura con un pañuelo blanco en el piso, iluminado por la luz de una ventana">
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h4">Aventura gráfica</h3>
+            <p class="card-text">Una historia de “elige tu propia aventura”: 15 pantallas, decisiones en cada una y tres finales distintos para Hladík.</p>
+            <a class="btn btn-contorno mt-auto align-self-start" href="sketch_261010b/index.html">Entrar a la aventura</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card tarjeta">
+          <img class="card-img-top" src="img/laberinto.jpg" alt="Hladík escribiendo a la luz de una lámpara, con un reloj enorme y un pelotón de fusilamiento al fondo">
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h4">El laberinto</h3>
+            <p class="card-text">Un minijuego dentro del relato: guiá a Hladík hasta la puerta sin cruzarte con el soldado que patrulla el pasillo.</p>
+            <a class="btn btn-dorado mt-auto align-self-start" href="tpfinalparte2/index.html">Jugar el laberinto</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- personajes -->
+  <section class="mb-5">
+    <h2 class="mb-4">Los protagonistas</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-6 col-md-4">
+        <div class="personaje">
+          <img src="img/jugador.png" alt="Hladík, con sombrero, valija y una estrella amarilla en el saco">
+          <h3>Hladík</h3>
+          <p class="mb-0 small">El escritor que intenta escapar.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="personaje">
+          <img src="img/soldado.png" alt="Un soldado visto desde arriba, con casco y fusil">
+          <h3>El soldado</h3>
+          <p class="mb-0 small">Patrulla el pasillo y no se detiene.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="personaje">
+          <img src="img/puerta.png" alt="Una puerta de madera con detalles dorados">
+          <h3>La puerta</h3>
+          <p class="mb-0 small">La única salida.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- enlaces -->
+  <section>
+    <h2 class="mb-4">Seguí explorando</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card tarjeta"><div class="card-body">
+          <h3 class="card-title h5">Proceso de producción</h3>
+          <p class="card-text">Cómo pasamos de un cuento a un videojuego: etapas, decisiones y la estructura del código.</p>
+          <a href="proceso.html">Ver el proceso →</a>
+        </div></div>
+      </div>
+      <div class="col-md-6">
+        <div class="card tarjeta"><div class="card-body">
+          <h3 class="card-title h5">El equipo</h3>
+          <p class="card-text">Quiénes hicimos este trabajo y en qué materia.</p>
+          <a href="equipo.html">Conocer al equipo →</a>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ventana de controles -->
+<div class="modal fade" id="modalControles" tabindex="-1" aria-labelledby="tituloControles" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title h4" id="tituloControles">Cómo se juega</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p>Movés a Hladík con las flechas del teclado:</p>
+        <p class="text-center fs-5"><span class="tecla">↑</span> <span class="tecla">↓</span> <span class="tecla">←</span> <span class="tecla">→</span></p>
+        <ul>
+          <li>Llegá a la puerta para ganar.</li>
+          <li>Si el soldado te alcanza, perdés.</li>
+          <li>En la pantalla final podés tocar el botón para volver a jugar.</li>
+        </ul>
+        <p class="mb-0 small" style="color:#bfa98a;">Tip: el soldado patrulla siempre el mismo pasillo. Observá su ritmo antes de cruzar.</p>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-dorado" href="tpfinalparte2/index.html">Ir al juego</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- pie -->
+<footer class="pie py-4 mt-5">
+  <div class="container text-center">
+    <p class="mb-1">Inspirado en <em>El milagro secreto</em>, de Jorge Luis Borges.</p>
+    <p class="mb-0">Programación para medios interactivos orientada a las tecnologías web · 2026</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
